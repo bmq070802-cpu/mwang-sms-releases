@@ -5,7 +5,7 @@ Mã nguồn không nằm ở đây.
 
 ## Cài lần đầu
 
-1. Trên điện thoại Android, mở: https://github.com/{REPO}/releases/latest/download/MwangSMS.apk
+1. Trên điện thoại Android, mở: https://github.com/bmq070802-cpu/mwang-sms-releases/releases/latest/download/MwangSMS.apk
 2. Mở tệp vừa tải. Nếu Android hỏi, cho phép trình duyệt cài ứng dụng.
 3. Bấm **Cài đặt**.
 
