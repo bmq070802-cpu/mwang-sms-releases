@@ -5,11 +5,21 @@ Mã nguồn không nằm ở đây.
 
 ## Cài lần đầu
 
-1. Trên điện thoại Android, mở: https://github.com/bmq070802-cpu/mwang-sms-releases/releases/latest/download/MwangSMS.apk
+1. Trên điện thoại Android, mở: https://github.com/{REPO}/releases/latest/download/MwangSMS.apk
 2. Mở tệp vừa tải. Nếu Android hỏi, cho phép trình duyệt cài ứng dụng.
 3. Bấm **Cài đặt**.
 
 Nếu máy đã có Mwang SMS, bản mới được cài **đè lên**, giữ nguyên dữ liệu. Không cần gỡ ứng dụng.
+
+## Không bật được quyền SMS (dòng "Cho phép" bị mờ)
+
+Android 15 trở lên khóa quyền SMS của ứng dụng cài từ tệp. Mở khóa một lần:
+
+1. Vào **Cài đặt điện thoại › Ứng dụng › SMS** (Mwang SMS).
+2. Bấm **⋮** ở góc trên bên phải › **Cho phép cài đặt bị hạn chế**.
+3. Vào **Quyền › SMS › Cho phép**.
+
+Nếu không thấy mục ở bước 2: mở ứng dụng, bấm cấp quyền SMS một lần rồi làm lại từ bước 1.
 
 ## Cập nhật về sau
 
